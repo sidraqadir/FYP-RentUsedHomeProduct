@@ -1,0 +1,233 @@
+.container {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.backBtn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.tabsContainer {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tab {
+  padding: 12px 20px;
+  font-weight: 600;
+  color: #64748b;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+}
+
+.tab.active {
+  color: #9333ea;
+}
+
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #9333ea;
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.requestCardHorizontal {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.imageWrapperSquare {
+  width: 160px;
+  height: 160px;
+  flex-shrink: 0;
+}
+
+.imageWrapperSquare img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.itemTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.badge.approved {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.renterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.renterBrief {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatarPlaceholder {
+  width: 32px;
+  height: 32px;
+  background: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.renterNameCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.requesterName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.renterRatingSummary {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.renterRatingSummary span {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.bookingDetails {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.bookingRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.totalPrice {
+  margin-left: auto;
+  font-weight: 800;
+  color: #9333ea;
+}
+
+.horizontalActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.approveFullBtn {
+  flex: 1;
+  background: #9333ea;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.declineFullBtn {
+  flex: 1;
+  background: #f1f5f9;
+  color: #475569;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

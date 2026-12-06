@@ -1,0 +1,270 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.topBar {
+  padding: 15px 20px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.content {
+  padding: 0 24px;
+}
+
+.successHeader {
+  text-align: center;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.checkIcon {
+  color: #22c55e;
+  margin-bottom: 25px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.5;
+  max-width: 250px;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 180px;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.productTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 4px;
+  flex: 1;
+}
+
+.totalBadge {
+  background: #f0f9ff;
+  color: #0369a1;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid #bae6fd;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.price span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+.infoBlock {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.blockTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.detailLabel {
+  color: #64748b;
+}
+
+.detailValue {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.detailValueHighlight {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.ownerRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ownerAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f1f5f9;
+}
+
+.ownerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ownerName {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 15px;
+}
+
+.ownerMeta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.starIcon {
+  color: #f59e0b;
+}
+
+.reviewsDropdown {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #f1f5f9;
+  width: 100%;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.reviewItem {
+  padding: 10px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.reviewerName {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.reviewRating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.reviewText {
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.reviewDate {
+  font-size: 10px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.loadingText, .noReviewsText {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.actionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rentalsBtn {
+  background: var(--primary);
+  color: white;
+  padding: 18px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 16px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.2);
+}
+
+.homeBtn {
+  color: #64748b;
+  padding: 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+}

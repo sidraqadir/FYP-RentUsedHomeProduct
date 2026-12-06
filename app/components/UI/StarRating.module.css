@@ -1,0 +1,42 @@
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  line-height: 1;
+}
+
+.halfStar {
+  display: inline-block;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.halfStar > svg {
+  display: block;
+}
+
+.halfFill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 50%;
+  overflow: hidden;
+}
+
+.halfFill svg {
+  display: block;
+}
+
+.filled {
+  color: #f59e0b;
+}
+
+.empty {
+  color: #d1d5db;
+}
+
+.value {
+  margin-left: 4px;
+  color: #64748b;
+  font-size: 0.9em;
+  font-weight: 600;
+}

@@ -1,0 +1,504 @@
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px 0;
+  background: white;
+  min-height: 100vh;
+}
+
+.imageCarousel {
+  position: sticky;
+  top: 100px;
+  width: 100%;
+  height: 500px;
+  background: #f8fafc;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.imageCarousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.topBar {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.backBtn {
+  background: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+.heartBtn {
+  background: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: var(--danger);
+}
+
+.badgeAvailable {
+  background: var(--success);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.carouselNav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: var(--text-main);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.imageCarousel:hover .carouselNav {
+  opacity: 1;
+}
+
+.carouselNav.left {
+  left: 15px;
+}
+
+.carouselNav.right {
+  right: 15px;
+}
+
+.dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.dot.active {
+  background: white;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.availabilityBanner {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #166534;
+}
+
+.bannerTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.bannerDates {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.metaRow {
+  display: flex;
+  gap: 25px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.starIcon {
+  color: var(--warning);
+  fill: currentColor;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.priceBlock {
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px 0;
+}
+
+.priceLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #701a75;
+  margin-bottom: 8px;
+}
+
+.priceValue {
+  font-size: 32px;
+  font-weight: 900;
+  color: #7c3aed;
+}
+
+.priceUnit {
+  font-size: 18px;
+  color: #1e293b;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.ownerProfile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 24px;
+  border: 1px solid transparent;
+  margin-top: 10px;
+}
+
+.ownerAvatar, .ownerAvatarPlaceholder {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ownerAvatarPlaceholder {
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ownerName {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.ownerMeta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.conditionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.conditionHeader {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.conditionValue {
+  color: var(--primary);
+}
+
+.conditionBarBg {
+  height: 10px;
+  background: var(--background-alt);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.conditionBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #a855f7 0%, #7c3aed 100%);
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.badgesRow {
+  display: flex;
+  gap: 15px;
+}
+
+.infoBadge {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  background: #f8fafc; /* Matches the background of the container better */
+  border-radius: 24px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.infoBadge:hover {
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  border-color: #f1f5f9;
+}
+
+.infoBadgeTitle {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.infoBadgeValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.bottomAction {
+  margin-top: 20px;
+}
+
+.bookBtn {
+  width: 100%;
+  background: var(--primary-gradient);
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  display: block;
+  box-shadow: 0 10px 20px rgba(147, 51, 234, 0.2);
+  transition: transform 0.2s;
+  text-decoration: none;
+}
+
+.bookBtn:hover {
+  transform: translateY(-2px);
+}
+
+.signInBtn {
+  width: 100%;
+  background: #cbd5e1;
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  display: block;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.signInBtn:hover {
+  background: #94a3b8;
+}
+
+.guestBanner {
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
+  border-radius: 16px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.guestBannerIcon {
+  width: 48px;
+  height: 48px;
+  background: #fae8ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guestBannerText {
+  display: flex;
+  flex-direction: column;
+}
+
+.guestBannerTitle {
+  font-weight: 700;
+  font-size: 16px;
+  color: #701a75;
+}
+
+.guestBannerSubtitle {
+  font-size: 14px;
+  color: #a21caf;
+  font-weight: 500;
+}
+
+.chatBtn {
+  margin-left: auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.chatBtn:hover {
+  background: #e2e8f0;
+  color: var(--primary);
+}
+
+/* Reviews Dropdown Styles */
+.reviewsDropdown {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 15px;
+  margin-top: -5px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.loadingText, .noReviewsText {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+  padding: 10px;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reviewItem {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.reviewerName {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text-main);
+}
+
+.reviewRating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.reviewText {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #475569;
+  margin: 0;
+}
+
+.reviewDate {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 6px;
+  text-align: right;
+}

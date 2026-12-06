@@ -1,0 +1,159 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  background: var(--background-alt);
+  min-height: 100vh;
+  padding-bottom: 20px;
+}
+
+.topBar {
+  background: white;
+  padding: 20px 20px 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.backBtn {
+  color: var(--text-main);
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+  border: 1px solid var(--border-color);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: var(--text-main);
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.detailRow:last-child {
+  margin-bottom: 0;
+}
+
+.detailRow.separator {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color);
+}
+
+.detailLabel {
+  color: var(--text-muted);
+}
+
+.detailValue {
+  font-weight: 700;
+}
+
+.detailValueHighlight {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.ownerRow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.ownerAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #f3e8ff;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ownerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ownerName {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.ownerRating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.disputeBox {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.disputeHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.disputeText {
+  color: #991b1b;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.disputeList {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 0;
+  padding-left: 30px;
+}
+
+.disputeList li {
+  color: #7f1d1d;
+  font-size: 12px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.disputeList li:last-child {
+  margin-bottom: 0;
+}

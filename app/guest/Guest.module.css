@@ -1,0 +1,266 @@
+.container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 90px;
+  background: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.guestInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.guestIcon {
+  color: var(--text-muted);
+}
+
+.guestText {
+  display: flex;
+  flex-direction: column;
+}
+
+.guestTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.guestTitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.limitedBadge {
+  background: #fef08a;
+  color: #a16207;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.guestSubtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.signInBtnSmall {
+  background: var(--primary);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.searchBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  opacity: 0.6;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 15px;
+  color: var(--text-muted);
+  width: 20px;
+  height: 20px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 12px 12px 12px 45px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--background-alt);
+  font-size: 14px;
+  outline: none;
+}
+
+.banner {
+  background: #f3e8ff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bannerTitle {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.bannerText {
+  color: #6b21a8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bannerBtn {
+  background: var(--primary);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 5px;
+  text-decoration: none;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.sectionAction {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.productCard {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-color);
+}
+
+.productImageWrapper {
+  position: relative;
+  height: 160px;
+  background: #f1f5f9;
+}
+
+.productImageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--success);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.badge.rented {
+  background: #64748b;
+  color: white;
+}
+
+.productInfo {
+  padding: 12px;
+}
+
+.productTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.productRating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.starIcon {
+  color: var(--warning);
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.productPrice {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.floatingBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  max-width: 440px;
+  margin: 0 auto;
+  background: var(--primary);
+  color: white;
+  padding: 16px;
+  border-radius: 16px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 20px rgba(147, 51, 234, 0.3);
+  z-index: 100;
+}
+
+.guestActionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #f3e8ff;
+  color: var(--primary);
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+}
+
+.productCard:hover .guestActionBtn {
+  background: var(--primary);
+  color: white;
+}
