@@ -1,0 +1,173 @@
+.authContainer {
+  min-height: 100vh;
+  background: var(--primary-gradient);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px 0;
+}
+
+.logoSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.logoBox {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.logoBox svg {
+  color: var(--primary);
+  width: 40px;
+  height: 40px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.toggleContainer {
+  display: flex;
+  background: var(--background-alt);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.toggleBtn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.toggleBtn.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 10px rgba(147, 51, 234, 0.3);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 15px;
+  color: var(--text-muted);
+  width: 20px;
+  height: 20px;
+}
+
+.rightIcon {
+  position: absolute;
+  right: 15px;
+  color: var(--text-muted);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.input {
+  width: 100%;
+  padding: 16px 45px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--background-alt);
+  font-size: 14px;
+  color: var(--text-main);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  background: white;
+}
+
+.select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.selectWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.forgotPassword {
+  align-self: flex-end;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: -5px;
+}
+
+.primaryBtn {
+  width: 100%;
+  padding: 16px;
+  background: var(--primary);
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: opacity 0.2s;
+}
+
+.primaryBtn:hover {
+  opacity: 0.9;
+}
+
+.secondaryBtn {
+  width: 100%;
+  padding: 16px;
+  background: white;
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+}
